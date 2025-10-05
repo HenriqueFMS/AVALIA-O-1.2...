@@ -1,0 +1,40 @@
+import java.util.Scanner;
+
+        System.out.println("==============================================");
+        System.out.println("🌡️  CONVERSOR DE TEMPERATURA - VERSÃO JAVA 🌡️");
+        System.out.println("==============================================");
+        System.out.println("Este programa converte uma temperatura em °C");
+        System.out.println("para as escalas Fahrenheit (°F) e Kelvin (K).");
+        System.out.println("----------------------------------------------");
+
+        // Cria o leitor de dados
+        Scanner entrada = new Scanner(System.in);
+
+        // Solicita o valor em Celsius
+        System.out.print("➡️  Digite a temperatura em Celsius (°C): ");
+        double celsius = entrada.nextDouble();
+
+        // Processamento das conversões
+        double fahrenheit = (celsius * 9.0 / 5.0) + 32.0;
+        double kelvin = celsius + 273.15;
+
+        // Linha separadora
+        System.out.println("\n----------------------------------------------");
+        System.out.println("📊  RESULTADO DAS CONVERSÕES");
+        System.out.println("----------------------------------------------");
+
+        // Saída formatada dos resultados
+        System.out.printf("🌤️  Temperatura em Celsius:     %.2f °C\n", celsius);
+        System.out.printf("🔥  Temperatura em Fahrenheit:  %.2f °F\n", fahrenheit);
+        System.out.printf("❄️  Temperatura em Kelvin:      %.2f K\n", kelvin);
+
+        // Mensagem final
+        System.out.println("----------------------------------------------");
+        System.out.println("✅ Conversão concluída com sucesso!");
+        System.out.println("Obrigado por usar o Conversor de Temperaturas!");
+        System.out.println("==============================================");
+
+        // Fecha o Scanner
+        entrada.close();
+    }
+}
